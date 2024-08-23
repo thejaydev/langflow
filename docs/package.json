@@ -5,8 +5,8 @@
   "scripts": {
     "clear-docs": "rimraf ./docs/",
     "pull": "npm run clear-docs && npx @sillsdev/docu-notion -n $NOTION_TOKEN -r $NOTION_DOCS_ROOT_PAGE_ID",
-    "start": "docusaurus start",
-    "build": "docusaurus build",
+    "start": "node init && docusaurus start",
+    "build": "node init && docusaurus build",
     "deploy": "docusaurus deploy",
     "serve": "docusaurus serve"
   },
